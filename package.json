@@ -1,0 +1,14 @@
+{
+  "name": "kavery-bank",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:backend": "cmd /c \"set JAVA_HOME=%CD%\\tools\\jdk21&& cd /d %CD%\\backend && ..\\tools\\maven\\bin\\mvn.cmd spring-boot:run\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently -k -p \"[{name}]\" -n \"BACKEND,FRONTEND\" -c \"cyan,magenta\" \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,653 @@
+﻿mvn.cmd : WARNING: A restricted method in java.lang.System has been called
+At line:1 char:1
++ & "E:\os\OneDrive\Desktop\bank\tools\maven\bin\mvn.cmd" clean compile ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A rest...has been called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module 
+(file:/E:/os/OneDrive/Desktop/bank/tools/maven/lib/jansi-2.4.0.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by 
+com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper 
+(file:/E:/os/OneDrive/Desktop/bank/tools/maven/lib/guava-32.0.1-jre.jar)
+WARNING: Please consider reporting this to the maintainers of class 
+com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+WARNING: Final field _cipher in class org.sonatype.plexus.components.sec.dispatcher.DefaultSecDispatcher has been 
+mutated reflectively by class org.eclipse.sisu.bean.BeanPropertyField in unnamed module @3b2da18f 
+(file:/E:/os/OneDrive/Desktop/bank/tools/maven/lib/org.eclipse.sisu.inject-0.9.0.M2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.kaverybank:kavery-bank >---------------------
+[INFO] Building Kavery Bank 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ kavery-bank ---
+[INFO] Deleting E:\os\OneDrive\Desktop\bank\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ kavery-bank ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ kavery-bank ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 105 source files with javac [debug release 17] to target\classes
+[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/controller/NotificationController.java:[20,39] variable notificationService not initialized in the default constructor
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/controller/NotificationController.java:[21,31] variable userContext not initialized in the default constructor
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/security/UserContext.java:[28,35] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/dto/common/ApiResponse.java:[25,27] cannot find symbol
+  symbol:   method <T>builder()
+  location: class com.kaverybank.dto.common.ApiResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/dto/common/ApiResponse.java:[34,27] cannot find symbol
+  symbol:   method <T>builder()
+  location: class com.kaverybank.dto.common.ApiResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuditLogServiceImpl.java:[20,37] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.entity.AuditLog
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[46,49] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[47,74] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[49,60] cannot find symbol
+  symbol:   method getMobileNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[50,86] cannot find symbol
+  symbol:   method getMobileNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[52,57] cannot find symbol
+  symbol:   method getPanNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[53,83] cannot find symbol
+  symbol:   method getPanNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[55,61] cannot find symbol
+  symbol:   method getAadhaarNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[56,87] cannot find symbol
+  symbol:   method getAadhaarNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[59,25] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[60,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[61,61] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[70,37] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.entity.Customer
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[73,34] cannot find symbol
+  symbol:   method getFullName()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[74,53] cannot find symbol
+  symbol:   method getDateOfBirth()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[75,56] cannot find symbol
+  symbol:   method getGender()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[76,38] cannot find symbol
+  symbol:   method getMobileNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[77,33] cannot find symbol
+  symbol:   method getAddress()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[78,30] cannot find symbol
+  symbol:   method getCity()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[79,31] cannot find symbol
+  symbol:   method getState()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[80,33] cannot find symbol
+  symbol:   method getPincode()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[81,35] cannot find symbol
+  symbol:   method getPanNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[82,39] cannot find symbol
+  symbol:   method getAadhaarNumber()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[83,36] cannot find symbol
+  symbol:   method getOccupation()
+  location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[91,34] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.entity.Account
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[106,55] cannot find symbol
+  symbol:   method getFullName()
+  location: variable customer of type com.kaverybank.entity.Customer
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[104,39] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[104,53] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[104,70] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[105,41] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[109,35] cannot find symbol
+  symbol:   method getFullName()
+  location: variable customer of type com.kaverybank.entity.Customer
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[108,52] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[115,55] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[123,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.dto.auth.AuthResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[128,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[129,27] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[130,29] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[136,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.kaverybank.dto.auth.LoginRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[139,17] cannot find symbol
+  symbol:   method isAccountLocked()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[140,21] cannot find symbol
+  symbol:   method getLockTime()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[140,51] cannot find symbol
+  symbol:   method getLockTime()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[143,17] cannot find symbol
+  symbol:   method setAccountLocked(boolean)
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[144,17] cannot find symbol
+  symbol:   method setFailedLoginAttempts(int)
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[145,17] cannot find symbol
+  symbol:   method setLockTime(<nulltype>)
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[149,45] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.kaverybank.dto.auth.LoginRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[149,65] cannot find symbol
+  symbol:   method getPasswordHash()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[150,45] cannot find symbol
+  symbol:   method getFailedLoginAttempts()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[151,21] cannot find symbol
+  symbol:   method getFailedLoginAttempts()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[152,21] cannot find symbol
+  symbol:   method setAccountLocked(boolean)
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[153,21] cannot find symbol
+  symbol:   method setLockTime(java.time.LocalDateTime)
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[155,47] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[155,61] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[155,78] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[156,53] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[163,51] cannot find symbol
+  symbol:   method getFailedLoginAttempts()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[161,43] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[161,57] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[161,74] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[162,49] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[167,13] cannot find symbol
+  symbol:   method setFailedLoginAttempts(int)
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[168,13] cannot find symbol
+  symbol:   method setLockTime(<nulltype>)
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[169,13] cannot find symbol
+  symbol:   method setLastLogin(java.time.LocalDateTime)
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[175,49] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[183,39] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[183,53] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[183,70] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[184,38] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[187,52] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[191,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.dto.auth.AuthResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[196,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[197,27] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[198,29] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[207,24] cannot find symbol
+  symbol:   method isRevoked()
+  location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[210,24] cannot find symbol
+  symbol:   method getExpiryDate()
+  location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[214,32] cannot find symbol
+  symbol:   method getUser()
+  location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[218,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.dto.auth.AuthResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[223,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[224,27] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[225,29] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[234,32] cannot find symbol
+  symbol:   method getUser()
+  location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[235,20] cannot find symbol
+  symbol:   method setRevoked(boolean)
+  location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[238,39] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[238,53] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[238,70] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[239,39] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[242,52] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[249,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.kaverybank.dto.auth.ForgotPasswordRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[250,90] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.kaverybank.dto.auth.ForgotPasswordRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[254,67] cannot find symbol
+  symbol:   method builder()
+  location: class com.kaverybank.entity.PasswordResetToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[262,39] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[262,53] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[262,70] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[263,48] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[266,36] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[271,89] cannot find symbol
+  symbol:   method getToken()
+  location: variable request of type com.kaverybank.dto.auth.ResetPasswordRequest
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.555 s
+[INFO] Finished at: 2026-08-19T22:11:26+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project kavery-bank: Compilation failure: Compilation failure: 
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/controller/NotificationController.java:[20,39] variable notificationService not initialized in the default constructor
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/controller/NotificationController.java:[21,31] variable userContext not initialized in the default constructor
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/security/UserContext.java:[28,35] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/dto/common/ApiResponse.java:[25,27] cannot find symbol
+[ERROR]   symbol:   method <T>builder()
+[ERROR]   location: class com.kaverybank.dto.common.ApiResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/dto/common/ApiResponse.java:[34,27] cannot find symbol
+[ERROR]   symbol:   method <T>builder()
+[ERROR]   location: class com.kaverybank.dto.common.ApiResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuditLogServiceImpl.java:[20,37] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.entity.AuditLog
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[46,49] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[47,74] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[49,60] cannot find symbol
+[ERROR]   symbol:   method getMobileNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[50,86] cannot find symbol
+[ERROR]   symbol:   method getMobileNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[52,57] cannot find symbol
+[ERROR]   symbol:   method getPanNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[53,83] cannot find symbol
+[ERROR]   symbol:   method getPanNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[55,61] cannot find symbol
+[ERROR]   symbol:   method getAadhaarNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[56,87] cannot find symbol
+[ERROR]   symbol:   method getAadhaarNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[59,25] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[60,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[61,61] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[70,37] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.entity.Customer
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[73,34] cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[74,53] cannot find symbol
+[ERROR]   symbol:   method getDateOfBirth()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[75,56] cannot find symbol
+[ERROR]   symbol:   method getGender()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[76,38] cannot find symbol
+[ERROR]   symbol:   method getMobileNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[77,33] cannot find symbol
+[ERROR]   symbol:   method getAddress()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[78,30] cannot find symbol
+[ERROR]   symbol:   method getCity()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[79,31] cannot find symbol
+[ERROR]   symbol:   method getState()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[80,33] cannot find symbol
+[ERROR]   symbol:   method getPincode()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[81,35] cannot find symbol
+[ERROR]   symbol:   method getPanNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[82,39] cannot find symbol
+[ERROR]   symbol:   method getAadhaarNumber()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[83,36] cannot find symbol
+[ERROR]   symbol:   method getOccupation()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.RegisterRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[91,34] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.entity.Account
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[106,55] cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable customer of type com.kaverybank.entity.Customer
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[104,39] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[104,53] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[104,70] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[105,41] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[109,35] cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable customer of type com.kaverybank.entity.Customer
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[108,52] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[115,55] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[123,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.dto.auth.AuthResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[128,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[129,27] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[130,29] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[136,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.LoginRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[139,17] cannot find symbol
+[ERROR]   symbol:   method isAccountLocked()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[140,21] cannot find symbol
+[ERROR]   symbol:   method getLockTime()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[140,51] cannot find symbol
+[ERROR]   symbol:   method getLockTime()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[143,17] cannot find symbol
+[ERROR]   symbol:   method setAccountLocked(boolean)
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[144,17] cannot find symbol
+[ERROR]   symbol:   method setFailedLoginAttempts(int)
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[145,17] cannot find symbol
+[ERROR]   symbol:   method setLockTime(<nulltype>)
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[149,45] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.LoginRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[149,65] cannot find symbol
+[ERROR]   symbol:   method getPasswordHash()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[150,45] cannot find symbol
+[ERROR]   symbol:   method getFailedLoginAttempts()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[151,21] cannot find symbol
+[ERROR]   symbol:   method getFailedLoginAttempts()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[152,21] cannot find symbol
+[ERROR]   symbol:   method setAccountLocked(boolean)
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[153,21] cannot find symbol
+[ERROR]   symbol:   method setLockTime(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[155,47] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[155,61] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[155,78] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[156,53] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[163,51] cannot find symbol
+[ERROR]   symbol:   method getFailedLoginAttempts()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[161,43] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[161,57] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[161,74] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[162,49] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[167,13] cannot find symbol
+[ERROR]   symbol:   method setFailedLoginAttempts(int)
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[168,13] cannot find symbol
+[ERROR]   symbol:   method setLockTime(<nulltype>)
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[169,13] cannot find symbol
+[ERROR]   symbol:   method setLastLogin(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[175,49] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[183,39] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[183,53] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[183,70] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[184,38] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[187,52] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[191,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.dto.auth.AuthResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[196,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[197,27] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[198,29] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[207,24] cannot find symbol
+[ERROR]   symbol:   method isRevoked()
+[ERROR]   location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[210,24] cannot find symbol
+[ERROR]   symbol:   method getExpiryDate()
+[ERROR]   location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[214,32] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[218,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.dto.auth.AuthResponse
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[223,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[224,27] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[225,29] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[234,32] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[235,20] cannot find symbol
+[ERROR]   symbol:   method setRevoked(boolean)
+[ERROR]   location: variable storedToken of type com.kaverybank.entity.RefreshToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[238,39] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[238,53] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[238,70] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[239,39] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[242,52] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[249,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.ForgotPasswordRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[250,90] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.ForgotPasswordRequest
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[254,67] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.kaverybank.entity.PasswordResetToken
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[262,39] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[262,53] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[262,70] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[263,48] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[266,36] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.kaverybank.entity.User
+[ERROR] /E:/os/OneDrive/Desktop/bank/backend/src/main/java/com/kaverybank/service/impl/AuthServiceImpl.java:[271,89] cannot find symbol
+[ERROR]   symbol:   method getToken()
+[ERROR]   location: variable request of type com.kaverybank.dto.auth.ResetPasswordRequest
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
